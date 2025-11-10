@@ -1,0 +1,16 @@
+# values.yaml (ejemplo)
+prometheus:
+  prometheusSpec:
+    retention: 10d
+
+kubeStateMetrics:
+  enabled: true
+
+nodeExporter:
+  enabled: true
+
+# Habilitar el serviceMonitor para kubelet (intento simple)
+kubelet:
+  serviceMonitor:
+    https: true
+    insecureSkipVerify: true

@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: sre-rollback-app
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Cgomomz10/sre-rollback-deployments.git
+    targetRevision: HEAD
+    path: v1  # Start with stable version
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: default
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+    - CreateNamespace=true
