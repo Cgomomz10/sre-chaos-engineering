@@ -6,3 +6,5 @@ exercises/exercise16/
 exercises/exercise16/
 exercises/exercise16
 exercises/exercise9
+exercises/**/minikube-linux-amd64
+exercises/**/.terraform/providers/**/terraform-provider-*
