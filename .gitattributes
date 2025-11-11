@@ -1,0 +1,2 @@
+exercises/**/minikube-linux-amd64 filter=lfs diff=lfs merge=lfs -text
+exercises/**/.terraform/providers/**/terraform-provider-* filter=lfs diff=lfs merge=lfs -text
